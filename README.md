@@ -15,7 +15,7 @@ I designed a connected enterprise workspace built around one shared task collect
 
 A critical ownership defect emerged when a former assignee could still change a reassigned task's status. A focused interaction correction restricted editing and rejected unauthorized saving in the tested prototype scenario. Subsequent user-reported manual regression checks supported activity integrity and current-assignee editing.
 
-The project demonstrates an evidence-grounded approach to designing complex operational workflows. It uses synthetic data; formal usability outcomes, production authorization, and business impact remain unverified.
+[Try the portfolio demo](https://www.lotolipi.space/work/workatlas). The manual sprint records below describe the prototype scenarios that were checked.
 
 [Explore the case-study presentation](#case-study-presentation) · [Review the design and verification evidence](docs/SPRINT_03_BLOCKER_RESOLUTION.md)
 
@@ -61,14 +61,6 @@ A six-frame visual case study was prepared:
 5. **Defect resolution** — ownership boundary and correction
 6. **Evidence and reflection** — manual checks, capabilities, limitations
 
-**Presentation exports:** [View the final case-study PDF](https://drive.google.com/file/d/1hbOIAZaUfbbNq1OZzaKGkB7WqoYDD5S7/view) · [View/download the six-frame PNG export ZIP](https://drive.google.com/file/d/1ZQUW4DRGkSy2FIiUbKQWMeeOwhLmPy0M/view). These files are hosted in Google Drive, not yet committed as binary assets to GitHub. Access depends on the Drive files' sharing permissions.
-
-## Project status
-
-**Interactive prototype and case-study presentation completed for the documented scenarios; further validation remains open.** This is a portfolio prototype, not a shipped product.
-
-## Design approach
-
-Problem framing → information architecture → role and workflow modeling → interactive prototyping → manual scenario checks → defect correction → evidence-grounded reflection.
+**Presentation exports:** [View the final case-study PDF](https://drive.google.com/file/d/1hbOIAZaUfbbNq1OZzaKGkB7WqoYDD5S7/view) · [View/download the six-frame PNG export ZIP](https://drive.google.com/file/d/1ZQUW4DRGkSy2FIiUbKQWMeeOwhLmPy0M/view). Access depends on the Drive files’ sharing permissions.
 
 **Created by Shilpi Mishra (Lotolipi).**
