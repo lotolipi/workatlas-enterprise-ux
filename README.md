@@ -7,6 +7,11 @@ WorkAtlas explores a role-aware task workspace that connects **My Day**, **Work 
 
 > **Evidence boundary:** WorkAtlas is an independent portfolio exploration using fictional people, tasks, and scenarios. It is not an employer product, production deployment, or validated business outcome. No confidential employer materials are included.
 
+
+**Recruiter quick view:** [Open interactive case study](https://www.lotolipi.space/work/workatlas) · [Visual evidence atlas](docs/VISUAL_EVIDENCE.md) · [Verification and decisions](docs/SPRINT_03_BLOCKER_RESOLUTION.md) · [Designer profile](https://github.com/lotolipi) · [Résumé](https://www.lotolipi.space/resume)
+
+**My contribution:** Problem framing, information architecture, role-aware interaction design, responsive prototyping and manual scenario verification. The project is an independent exploration, not a deployed employer system.
+
 ## Case study at a glance
 
 WorkAtlas explores how individual contributors and team leads can move beyond tracking work to resolving blockers, understanding ownership, and maintaining accountability.
